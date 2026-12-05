@@ -3,8 +3,8 @@
 Public website for the Fluid Track iOS app, providing the app's Terms &
 Conditions and Privacy Policy.
 
-- [Privacy Policy](https://diana-atas.github.io/fluid-track/privacy.html)
-- [Terms & Conditions](https://diana-atas.github.io/fluid-track/terms.html)
+- [Privacy Policy](https://contactmyfluidlog.github.io/legal/privacy.html)
+- [Terms & Conditions](https://contactmyfluidlog.github.io/legal/terms.html)
 
 Plain HTML and CSS — no build step and no dependencies. Served by GitHub Pages
 from the `main` branch.
