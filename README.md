@@ -1,6 +1,6 @@
-# Fluid Track — website
+# My Fluid Log — website
 
-Website for the Fluid Track iOS app: a home page and the app's Privacy Policy.
+Website for My Fluid Log, an iOS app: a home page and the app's Privacy Policy.
 
 - [Home](https://contactmyfluidlog.github.io/legal/)
 - [Privacy Policy](https://contactmyfluidlog.github.io/legal/privacy.html)
@@ -19,16 +19,15 @@ goes live shortly after.
 
 ## Placeholders to fill in
 
-The Privacy Policy still contains placeholders. Replace these in
-`privacy.html`:
+`privacy.html` still has one placeholder: `[Insert Date]`, the policy's
+effective date.
 
-- `[Insert Date]` — effective date
-- `[Client Name]` — the publisher's name
-- `[Client Email]` — contact email
+## Contact details
 
-The email also appears in the footer of both pages, including `index.html`, and
-is used twice per occurrence — once as the `mailto:` link target and once as the
-visible text.
+The publisher's name and contact email are in the Contact section of
+`privacy.html`. The email also appears in the footer of both pages, and is used
+twice each time — once as the `mailto:` link target and once as the visible
+text. Change them all together.
 
 ## Editing
 
@@ -61,6 +60,6 @@ There are no custom Terms & Conditions. When an app has no custom licence
 agreement, Apple's
 [standard licence agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
 applies automatically, so leave **App Information → License Agreement** unset.
-Apps with auto-renewable subscriptions must also link to Terms of Use; Fluid
-Track has none. The medical disclaimer lives on the Home page and in the app's
-onboarding.
+Apps with auto-renewable subscriptions must also link to Terms of Use;
+My Fluid Log has none. The medical disclaimer lives on the Home page and in the
+app's onboarding.
