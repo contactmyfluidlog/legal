@@ -293,15 +293,6 @@ main {
   max-width: 34ch;
 }
 
-.footer-bottom {
-  border-top: 1px solid rgb(255 255 255 / 0.25);
-  margin-top: 2.5rem;
-  padding-top: 1.5rem;
-  text-align: center;
-  font-size: 0.9rem;
-  color: var(--text-muted-on-secondary);
-}
-
 /* ---------- Legal document pages ---------- */
 
 .legal {
