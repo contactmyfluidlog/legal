@@ -125,21 +125,6 @@ a {
   text-underline-offset: 4px;
 }
 
-/* On narrow screens the brand takes its own row and the links sit below it,
-   which avoids needing a JavaScript menu toggle. */
-@media (max-width: 32rem) {
-  .brand {
-    width: 100%;
-    margin-right: 0;
-  }
-
-  .site-nav {
-    width: 100%;
-    justify-content: space-between;
-    gap: 0.75rem;
-  }
-}
-
 /* ---------- Buttons ---------- */
 
 .btn {
@@ -162,17 +147,6 @@ a {
 .btn-primary {
   background-color: var(--color-accent);
   color: var(--text-on-accent);
-}
-
-.btn-outline {
-  background-color: transparent;
-  color: var(--color-secondary);
-  border-color: var(--color-secondary);
-}
-
-.btn-on-accent {
-  background-color: var(--color-secondary);
-  color: var(--text-on-secondary);
 }
 
 /* ---------- Hero ---------- */
@@ -259,22 +233,22 @@ main {
   font-size: 0.98rem;
 }
 
-/* ---------- Call-to-action band ---------- */
+/* ---------- Disclaimer band ---------- */
 
-.cta {
+.disclaimer {
   background-color: var(--color-accent);
   color: var(--text-on-accent);
   text-align: center;
   padding-block: clamp(2.75rem, 8vw, 4.5rem);
 }
 
-.cta h2 {
+.disclaimer h2 {
   font-size: clamp(1.6rem, 5vw, 2.25rem);
 }
 
-.cta p {
+.disclaimer p {
   max-width: 52ch;
-  margin: 1rem auto 2rem;
+  margin: 1rem auto 0;
 }
 
 /* ---------- Footer ---------- */
