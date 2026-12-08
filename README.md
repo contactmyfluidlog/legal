@@ -24,10 +24,9 @@ effective date.
 
 ## Contact details
 
-The publisher's name and contact email are in the Contact section of
-`privacy.html`. The email also appears in the footer of both pages, and is used
-twice each time — once as the `mailto:` link target and once as the visible
-text. Change them all together.
+The contact email is in the Contact section of `privacy.html`. It also appears
+in the footer of both pages, and is used twice each time — once as the
+`mailto:` link target and once as the visible text. Change them all together.
 
 ## Editing
 
