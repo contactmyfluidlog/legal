@@ -17,10 +17,11 @@ goes live shortly after.
 | `privacy.html`      | Privacy Policy                                |
 | `assets/styles.css` | Shared stylesheet for all pages               |
 
-## Placeholders to fill in
+## Policy date
 
-`privacy.html` still has one placeholder: `[Insert Date]`, the policy's
-effective date.
+When the Privacy Policy's wording changes, update the date at the top of
+`privacy.html`. The policy's "Changes to This Privacy Policy" section promises
+this.
 
 ## Contact details
 

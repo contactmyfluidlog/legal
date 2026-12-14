@@ -308,7 +308,7 @@ main {
   line-height: 1.2;
 }
 
-.legal .effective-date {
+.legal .last-updated {
   color: var(--text-muted);
   margin-top: 0.5rem;
 }
